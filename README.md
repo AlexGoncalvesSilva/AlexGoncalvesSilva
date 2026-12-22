@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there, I'm Alex Gonçalves Silva 👋
 
-<!--
-**AlexGoncalvesSilva/AlexGoncalvesSilva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer and Computer Science student at **Universidade Católica de Pernambuco (UNICAP)**, based in Recife, Brazil.
 
-Here are some ideas to get you started:
+I hold a prior degree in **Digital Games**, where I built strong foundations in C#, Unity, and Augmented Reality. Today, I'm expanding my focus toward software engineering, backend integration, and automation while pursuing a second degree in Computer Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Featured Projects
+
+- **[Blue-Spectrum-Investigation](https://github.com/AlexGoncalvesSilva/Blue-Spectrum-Investigation)** — Investigative game developed as the final project for the Digital Games degree (beta build, playable demo on itch.io).
+- **[AR-Cognitive-Screening](https://github.com/AlexGoncalvesSilva/AR-Cognitive-Screening)** — Unity AR mobile app adapting the MoCA cognitive screening test with locomotion analysis (PIBIC research).
+- **[UnityNodeLogin](https://github.com/AlexGoncalvesSilva/UnityNodeLogin)** — Node.js prototype for Unity authentication and database integration.
+- **[MobileGameAR](https://github.com/AlexGoncalvesSilva/MobileGameAR)** — Educational mobile AR game about Brazilian Northeast biomes.
+- **[MetroidvaniaGame](https://github.com/AlexGoncalvesSilva/MetroidvaniaGame)** — 2D Metroidvania game developed in Unity as a personal learning project.
+
+## 🛠️ Tech Stack
+
+- **Languages:** C#, Python, JavaScript, Java, C/C++
+- **Engines & Tools:** Unity, Node.js, Git & GitHub, Linux
+
+## 📫 Let's Connect
+
+- **Email:** alexgon.silva01@gmail.com
+- **LinkedIn:** [linkedin.com/in/alex-gonçalves-silva](https://www.linkedin.com/in/alex-gon%C3%A7alves-silva/)
