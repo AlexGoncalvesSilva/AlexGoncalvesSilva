@@ -6,6 +6,7 @@ I hold a prior degree in **Digital Games**, where I built strong foundations in 
 
 ## 🚀 Featured Projects
 
+- **[ai-workflow-orchestrator](https://github.com/AlexGoncalvesSilva/ai-workflow-orchestrator)** — Webhook-driven AI workflow orchestrator built with FastAPI, SQLModel, and an OpenAI-compatible LLM architecture, featuring mock mode, retries, and pytest test coverage.
 - **[Blue-Spectrum-Investigation](https://github.com/AlexGoncalvesSilva/Blue-Spectrum-Investigation)** — Investigative game developed as the final project for the Digital Games degree (beta build, playable demo on itch.io).
 - **[AR-Cognitive-Screening](https://github.com/AlexGoncalvesSilva/AR-Cognitive-Screening)** — Unity AR mobile app adapting the MoCA cognitive screening test with locomotion analysis (PIBIC research).
 - **[UnityNodeLogin](https://github.com/AlexGoncalvesSilva/UnityNodeLogin)** — Node.js prototype for Unity authentication and database integration.
