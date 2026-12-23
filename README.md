@@ -15,8 +15,8 @@ I hold a prior degree in **Digital Games**, where I built strong foundations in 
 
 ## 🛠️ Tech Stack
 
-- **Languages:** C#, Python, JavaScript, Java, C/C++
-- **Engines & Tools:** Unity, Node.js, Git & GitHub, Linux
+- **Languages:** C#, Python, JavaScript, C/C++
+- **Engines & Tools:** Unity, Node.js, Git & GitHub, Linux, FastAPI, SQLite, Pytest
 
 ## 📫 Let's Connect
 
